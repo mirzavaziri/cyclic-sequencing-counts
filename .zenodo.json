@@ -1,0 +1,12 @@
+{
+  "title": "Column ascents of cyclic Latin squares and directed difference profiles on Z_n",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "Python code (standard library only) that recomputes, by exhaustive enumeration, the total column-ascent distribution of the row-permuted cyclic Latin squares for n up to 10, the directed difference profiles of Hamiltonian paths on Z_n and their support sizes up to n = 11, their symmetries and realizability conditions, the one- and two-step-size fibres, the sequencing counts of Z_n, the balanced profiles and their exceptions at n = 6 and 7 (up to n = 14), the column-ascent vectors against all Latin squares of order up to 5, and the endpoint-refined Eulerian numbers with their recursion and explicit formula.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["Latin squares", "Eulerian numbers", "sequencings", "terraces", "Hamiltonian paths", "cyclic groups"]
+}
