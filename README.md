@@ -1,5 +1,7 @@
 # Cyclic Latin squares, ring walks and difference profiles
 
+Archived version: [doi:10.5281/zenodo.25810748](https://doi.org/10.5281/zenodo.25810748).
+
 For a permutation `pi = (pi_1, ..., pi_n)` of `Z_n = {0, ..., n-1}` let `L_pi` be the Latin square with entries
 `L_pi(i, c) = (pi_i + c) mod n` (the rows of the cyclic Latin square, reordered). Count the ascents in every
 column read downwards and let `Sigma(L_pi)` be their total; `T_n^c(m)` is the number of `pi` with `Sigma = m`.
